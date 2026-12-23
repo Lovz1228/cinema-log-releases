@@ -1,14 +1,16 @@
 {
-    "versionCode":  34,
-    "versionName":  "0.11.0",
-    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.0/yingji-0.11.0.apk",
-    "sha256":  "30d1d9ee38fa0507665534d153585ebb5748984aa2f11c00bdc8b7c4b0bb960d",
-    "size":  54801656,
+    "versionCode":  35,
+    "versionName":  "0.11.1",
+    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.1/yingji-0.11.1.apk",
+    "sha256":  "513bee6f70a668a22601e5c7b8a86e935788f3444b33f1374d0f1ada98b3f463",
+    "size":  54801652,
+    "publishedAt":  "2026-12-23T17:49:40Z",
     "notes":  [
-                  "剧照大图：页码与滑动提示移到顶部，不再被系统导航栏挡住",
-                  "编辑页常驻「重选影片」按钮",
-                  "我的页新增「批量换剧照」：按片名重新抓一遍官方剧照",
-                  "应用内更新：发现新版本可直接下载并安装（我会在更新仓库发布新版）",
-                  "首次打开需要邀请码：只在本机核对，不收集任何信息"
-              ]
+                  "取消「批量换剧照」入口；新收集的剧照自动保存为 original 原图清晰度",
+                  "应用内更新改为与账迹相同线路策略：清单多路并发短超时（CDN / 代理 / 官方），安装包先走 CDN、gh-proxy 再退官方 GitHub",
+                  "下载后校验大小与 SHA-256，校验不过不安装"
+              ],
+    "apkMirrors":  [
+                       "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.1/yingji-0.11.1.apk"
+                   ]
 }
