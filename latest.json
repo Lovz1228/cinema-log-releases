@@ -1,16 +1,16 @@
 {
-    "versionCode":  36,
-    "versionName":  "0.11.2",
-    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.2/yingji-0.11.2.apk",
-    "sha256":  "965dcdd8cb0a85ed10b35c7e3b94a3a1b41bf1393abb187ad4277f168d6cc259",
+    "versionCode":  37,
+    "versionName":  "0.11.3",
+    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.3/yingji-0.11.3.apk",
+    "sha256":  "b038f2af877f16d8a51b44257ea6023a18e6095efdefeb4d6e858e0c0eeb049a",
     "size":  54834428,
-    "publishedAt":  "2026-12-23T18:06:49Z",
     "notes":  [
-                  "新增开屏动画「曝光」：奶油玻璃胶片带浮出，两格画面依次显影变亮，一道扫光划过，片名「映迹」由虚到实，小字「映像成迹」",
-                  "开屏固定酒红底（不跟随浅色主题），全程约 2 秒后淡出进入首页/邀请码",
-                  "底下页面加载与开屏同时进行，不额外拖慢启动"
+                  "下载线路重排：gh-proxy 优先（国内实测最快约 6MB/s），jsDelivr 大文件改到后面",
+                  "慢线自动放弃：9 秒内平均速度仍低于 100KB/s 就立刻切换下一条线路，不干等",
+                  "进度刷新改为每秒最多约 14 次、只在百分比变化时刷，界面更顺，下载不再被刷新拖慢",
+                  "其余与 0.11.2 相同：开屏「曝光」、映像成迹"
               ],
     "apkMirrors":  [
-                       "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.2/yingji-0.11.2.apk"
+                       "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.3/yingji-0.11.3.apk"
                    ]
 }
