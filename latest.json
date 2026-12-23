@@ -1,0 +1,14 @@
+{
+    "versionCode":  34,
+    "versionName":  "0.11.0",
+    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.0/yingji-0.11.0.apk",
+    "sha256":  "30d1d9ee38fa0507665534d153585ebb5748984aa2f11c00bdc8b7c4b0bb960d",
+    "size":  54801656,
+    "notes":  [
+                  "剧照大图：页码与滑动提示移到顶部，不再被系统导航栏挡住",
+                  "编辑页常驻「重选影片」按钮",
+                  "我的页新增「批量换剧照」：按片名重新抓一遍官方剧照",
+                  "应用内更新：发现新版本可直接下载并安装（我会在更新仓库发布新版）",
+                  "首次打开需要邀请码：只在本机核对，不收集任何信息"
+              ]
+}
