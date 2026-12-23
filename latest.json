@@ -1,16 +1,16 @@
 {
-    "versionCode":  35,
-    "versionName":  "0.11.1",
-    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.1/yingji-0.11.1.apk",
-    "sha256":  "513bee6f70a668a22601e5c7b8a86e935788f3444b33f1374d0f1ada98b3f463",
-    "size":  54801652,
-    "publishedAt":  "2026-12-23T17:49:40Z",
+    "versionCode":  36,
+    "versionName":  "0.11.2",
+    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.2/yingji-0.11.2.apk",
+    "sha256":  "965dcdd8cb0a85ed10b35c7e3b94a3a1b41bf1393abb187ad4277f168d6cc259",
+    "size":  54834428,
+    "publishedAt":  "2026-12-23T18:06:49Z",
     "notes":  [
-                  "取消「批量换剧照」入口；新收集的剧照自动保存为 original 原图清晰度",
-                  "应用内更新改为与账迹相同线路策略：清单多路并发短超时（CDN / 代理 / 官方），安装包先走 CDN、gh-proxy 再退官方 GitHub",
-                  "下载后校验大小与 SHA-256，校验不过不安装"
+                  "新增开屏动画「曝光」：奶油玻璃胶片带浮出，两格画面依次显影变亮，一道扫光划过，片名「映迹」由虚到实，小字「映像成迹」",
+                  "开屏固定酒红底（不跟随浅色主题），全程约 2 秒后淡出进入首页/邀请码",
+                  "底下页面加载与开屏同时进行，不额外拖慢启动"
               ],
     "apkMirrors":  [
-                       "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.1/yingji-0.11.1.apk"
+                       "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.2/yingji-0.11.2.apk"
                    ]
 }
