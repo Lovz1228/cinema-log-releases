@@ -1,17 +1,17 @@
 {
-    "versionCode": 39,
-    "versionName": "0.11.5",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.5/yingji-0.11.5.apk",
-    "sha256": "6c6510696ba3298bc7ccb0f941ed812c5dfcb0b44e6b546ed6fb6ae128156e0e",
+    "versionCode": 40,
+    "versionName": "0.11.6",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.6/yingji-0.11.6.apk",
+    "sha256": "8fb3fb991968135eb67c24dbcc8096863df7e2e2f4aaaf3085a4f272e8eed04c",
     "size": 41116891,
     "notes": [
-        "小报数字不再重叠：按列宽实际量过再定字号，放不下自动缩小；数字换成衬线字体，更有杂志感",
-        "长图海报墙更讲究：影片少时排成整齐宫格（最后一行居中），不再出现孤零零一格；影片多时保持错落拼贴",
-        "更新弹窗焕新：版本号大字、更新内容可滚动、下载时显示进度条与百分比，两个按钮改为胶囊形",
-        "统计口径统一：想看 = 还没看 · 看过 = 看了 1 次 · 回看 = 看了 2 次及以上（首页、我的、片库一致）",
-        "首页和我的页的统计数字现在可以点，点了直接跳到片库对应的筛选结果"
+        "修复应用内更新黑屏 / 被踢回桌面：下载改到后台线程，多线路（gh-proxy、jsDelivr 等）同时竞速，谁先下完并校验通过就用谁，其余立刻断开",
+        "安装包校验改为边下边分块计算，不再把 40MB 一次性读进内存，避免卡顿和内存不足",
+        "进度条取各线路里最高的进度，只在百分比上升时刷新，不再掉来掉去",
+        "包含 0.11.5 的全部改动：小报数字不重叠、海报墙整齐宫格、新更新弹窗、统计口径统一且可点击",
+        "注意：如果你现在装的是 0.11.4（或更早），这次需要手动安装一次本安装包；之后的更新就能在应用内直接完成了"
     ],
     "apkMirrors": [
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.5/yingji-0.11.5.apk"
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.6/yingji-0.11.6.apk"
     ]
 }
