@@ -1,16 +1,15 @@
 {
-    "versionCode":  37,
-    "versionName":  "0.11.3",
-    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.3/yingji-0.11.3.apk",
-    "sha256":  "b038f2af877f16d8a51b44257ea6023a18e6095efdefeb4d6e858e0c0eeb049a",
-    "size":  54834428,
+    "versionCode":  38,
+    "versionName":  "0.11.4",
+    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.4/yingji-0.11.4.apk",
+    "sha256":  "11df0071bb883fc81cf19171c9c9749a0c6a1379e37e812e87fb454c0a288e15",
+    "size":  54834424,
     "notes":  [
-                  "下载线路重排：gh-proxy 优先（国内实测最快约 6MB/s），jsDelivr 大文件改到后面",
-                  "慢线自动放弃：9 秒内平均速度仍低于 100KB/s 就立刻切换下一条线路，不干等",
-                  "进度刷新改为每秒最多约 14 次、只在百分比变化时刷，界面更顺，下载不再被刷新拖慢",
-                  "其余与 0.11.2 相同：开屏「曝光」、映像成迹"
+                  "编辑页键盘避让：弹出键盘时页面整体上移，正在输入的框自动滚到键盘上方，键盘动画结束再补滚一次，任何输入框都能看见自己在打什么",
+                  "小报数字改版：大年份和大数字换成衬线体（更有刊物感）；每格数字放不下时自动缩字号，不再和右边那列重叠；花费等高位数（如 ¥1,087.65）右侧留足空隙",
+                  "长图同步：长图里的年份、六项统计、总花费也换成同一套衬线数字，并加宽列间距"
               ],
     "apkMirrors":  [
-                       "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.3/yingji-0.11.3.apk"
+                       "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.4/yingji-0.11.4.apk"
                    ]
 }
