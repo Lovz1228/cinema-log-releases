@@ -1,17 +1,15 @@
 {
-    "versionCode": 40,
-    "versionName": "0.11.6",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.6/yingji-0.11.6.apk",
-    "sha256": "8fb3fb991968135eb67c24dbcc8096863df7e2e2f4aaaf3085a4f272e8eed04c",
+    "versionCode": 41,
+    "versionName": "0.11.7",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.7/yingji-0.11.7.apk",
+    "sha256": "db9934905c2006f12b0f3c62bfa045b87a948bcc2fd0a8fc190d03bd310b5670",
     "size": 41116891,
     "notes": [
-        "修复应用内更新黑屏 / 被踢回桌面：下载改到后台线程，多线路（gh-proxy、jsDelivr 等）同时竞速，谁先下完并校验通过就用谁，其余立刻断开",
-        "安装包校验改为边下边分块计算，不再把 40MB 一次性读进内存，避免卡顿和内存不足",
-        "进度条取各线路里最高的进度，只在百分比上升时刷新，不再掉来掉去",
-        "包含 0.11.5 的全部改动：小报数字不重叠、海报墙整齐宫格、新更新弹窗、统计口径统一且可点击",
-        "注意：如果你现在装的是 0.11.4（或更早），这次需要手动安装一次本安装包；之后的更新就能在应用内直接完成了"
+        "首页和「我的」里那行「想看 = 还没看 · 看过 = 看了 1 次 …」的说明文字去掉了，界面更干净",
+        "邀请码统一为一个公共邀请码；以前单独发出去的 5 个邀请码作废",
+        "应用内更新走新的后台下载（多线路竞速，不会黑屏）；已是 0.11.6 的可直接在应用内升级"
     ],
     "apkMirrors": [
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.6/yingji-0.11.6.apk"
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.7/yingji-0.11.7.apk"
     ]
 }
