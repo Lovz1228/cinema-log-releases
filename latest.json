@@ -1,15 +1,17 @@
 {
-    "versionCode":  38,
-    "versionName":  "0.11.4",
-    "apkUrl":  "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.4/yingji-0.11.4.apk",
-    "sha256":  "11df0071bb883fc81cf19171c9c9749a0c6a1379e37e812e87fb454c0a288e15",
-    "size":  54834424,
-    "notes":  [
-                  "编辑页键盘避让：弹出键盘时页面整体上移，正在输入的框自动滚到键盘上方，键盘动画结束再补滚一次，任何输入框都能看见自己在打什么",
-                  "小报数字改版：大年份和大数字换成衬线体（更有刊物感）；每格数字放不下时自动缩字号，不再和右边那列重叠；花费等高位数（如 ¥1,087.65）右侧留足空隙",
-                  "长图同步：长图里的年份、六项统计、总花费也换成同一套衬线数字，并加宽列间距"
-              ],
-    "apkMirrors":  [
-                       "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.4/yingji-0.11.4.apk"
-                   ]
+    "versionCode": 39,
+    "versionName": "0.11.5",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.5/yingji-0.11.5.apk",
+    "sha256": "6c6510696ba3298bc7ccb0f941ed812c5dfcb0b44e6b546ed6fb6ae128156e0e",
+    "size": 41116891,
+    "notes": [
+        "小报数字不再重叠：按列宽实际量过再定字号，放不下自动缩小；数字换成衬线字体，更有杂志感",
+        "长图海报墙更讲究：影片少时排成整齐宫格（最后一行居中），不再出现孤零零一格；影片多时保持错落拼贴",
+        "更新弹窗焕新：版本号大字、更新内容可滚动、下载时显示进度条与百分比，两个按钮改为胶囊形",
+        "统计口径统一：想看 = 还没看 · 看过 = 看了 1 次 · 回看 = 看了 2 次及以上（首页、我的、片库一致）",
+        "首页和我的页的统计数字现在可以点，点了直接跳到片库对应的筛选结果"
+    ],
+    "apkMirrors": [
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.5/yingji-0.11.5.apk"
+    ]
 }
