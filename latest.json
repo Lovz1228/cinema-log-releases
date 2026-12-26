@@ -1,18 +1,20 @@
 {
-    "versionCode": 45,
-    "versionName": "0.11.11",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk",
-    "sha256": "48e01cedf1aa75db0702c7ac42aa67d6927b727a51bc8731d550952f9b085a49",
-    "size": 41149655,
+    "versionCode": 46,
+    "versionName": "0.11.12",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.12/yingji-0.11.12.apk",
+    "sha256": "e9c4d3f47ebc0caa7055e579a4829c15e4dfb0fdffdcafb3c61d2ce853e4858b",
+    "size": 41149659,
     "notes": [
-        "观影记录每一场下面新增「存相册」按钮：一点就生成票根并存进手机相册 Pictures/映迹，不用再经过分享面板",
-        "「分享票根 ↗」保留：发微信、发朋友圈、发小红书、打印等仍走系统分享",
-        "存的同名规则：映迹票根_片名_日期-时间.png；票根版式与 0.11.10 相同（清晰海报在上、往下渐糊）"
+        "观影记录每场下面新增「存相册」：一点直接生成票根存进相册 Pictures/映迹（0.11.11 加入）；「分享票根 ↗」继续走系统分享",
+        "票根版式收紧：字号、行距、票尾整体收拢约 10%，内容完整不截断，留白更精炼",
+        "背景海报露出更多：票根顶边从 600 下移到 760，上方露出的海报面积增加约 27%",
+        "背景海报更清晰：票根把 TMDB 原图海报临时下载当背景（已填 Key 且联网时，自动匹配片名+年份）；0~560px 完全清楚，560→1040 才渐隐露出糊层；取不到原图自动用本地海报，不影响生成",
+        "应用平时保存的新海报也升级为 w780（原 w500），列表和详情里会更清晰"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.12/yingji-0.11.12.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.12/yingji-0.11.12.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.12/yingji-0.11.12.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.12/yingji-0.11.12.apk"
     ]
 }
