@@ -1,15 +1,17 @@
 {
-    "versionCode": 41,
-    "versionName": "0.11.7",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.7/yingji-0.11.7.apk",
-    "sha256": "db9934905c2006f12b0f3c62bfa045b87a948bcc2fd0a8fc190d03bd310b5670",
-    "size": 41116891,
+    "versionCode": 42,
+    "versionName": "0.11.8",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.8/yingji-0.11.8.apk",
+    "sha256": "ec41906189b291ef711136529570e515c81c9c1871d5acc55842ecb03e32a9ac",
+    "size": 41133275,
     "notes": [
-        "首页和「我的」里那行「想看 = 还没看 · 看过 = 看了 1 次 …」的说明文字去掉了，界面更干净",
-        "邀请码统一为一个公共邀请码；以前单独发出去的 5 个邀请码作废",
-        "应用内更新走新的后台下载（多线路竞速，不会黑屏）；已是 0.11.6 的可直接在应用内升级"
+        "新增「分享票根」：在详情页的每一场观影记录右下角点「分享票根 ↗」，会生成一张该片专属的纪念票根图",
+        "票根背景是该片海报，越往下越模糊越暗（渐变模糊），融进深酒红底色；前景是奶油纸色、左右锯齿边的电影票根，撕线处带缺口",
+        "票根上包含：片名/原名/年份片长类型、你的评分与第几遍、观影时间、方式（院线/流媒体）、同行人、票价、地点（影院·厅·座位）、影评全文、独一无二的票号与条码",
+        "标题用衬线宋体、数字与票价用衬线体、微标签用加大字距的无衬线体、票号条码用等宽体；长影评自动折行不截断",
+        "生成后直接调起系统分享（微信/QQ/小红书等）；没有海报的影片会自动用酒红渐变底"
     ],
     "apkMirrors": [
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.7/yingji-0.11.7.apk"
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.8/yingji-0.11.8.apk"
     ]
 }
