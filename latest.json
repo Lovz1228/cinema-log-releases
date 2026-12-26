@@ -1,20 +1,18 @@
 {
-    "versionCode": 64,
-    "versionName": "0.15.4",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.4/yingji-0.15.4.apk",
-    "sha256": "82bf0b6720d5516d6e4ff6e349670516fcbd5255a4a2ea7d42bff330d1b40b5d",
+    "versionCode": 66,
+    "versionName": "0.15.6",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.6/yingji-0.15.6.apk",
+    "sha256": "338f475404ba0a81e1e94fa4383bbddac01db01e0f80d25f2ff3fcd39230489d",
     "size": 41149659,
     "notes": [
-        "分享票根全新改版为「印章票」：整张图固定 9:16（1080×1920），一屏看完；纯黑底上一张奶油色打孔票纸——上下各 7 个半圆孔，四角与虚线两端也各挖半圆缺口",
-        "票根上半直接放完整原比例海报（不裁不拉伸，约占半屏）；往下依次是片名（年份）/斜体原名/年份·片长·类型、酒红评分大字 + 五颗金星 +「第 N 遍」胶囊",
-        "观影信息：时间、方式 / 同行 / 票价三栏、地点（影院·厅·座位，一行显示，不再与影评重叠）；影评全文带酒红竖线，长评自动缩小字号（最小 24px），极长才在末尾以「…」收尾",
-        "票根底部新增大号艺术字片名：外国片用原片名原文（拉丁字母转大写，如 LES MISÉRABLES），国产片用中文片名；外片时大字上方的小字显示中文名",
-        "存相册 / 分享到微信等照旧；已装 0.11.x 的封面式票根升级后直接替换为印章票"
+        "修复「明明已经是最新版本，还一直提示更新」：版本号改成直接读取安装包自身的版本（之前「我的→版本」里显示的是写死的旧版本号，导致比较出错）；现在已是最新会明确显示「已是最新版本 v0.15.6」",
+        "分享票根：观影方式选「流媒体」的那一场，不再显示「票价」栏和「地点」行（和记一片表单里一致），影评区域顺势上移；院线 / 其他 保持不变",
+        "分享票根其余样式同 0.15.4 印章票（9:16 奶油打孔纸票、上半原比例海报、底部外片原片名/国产片中文名艺术字）"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.4/yingji-0.15.4.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.4/yingji-0.15.4.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.4/yingji-0.15.4.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.4/yingji-0.15.4.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.6/yingji-0.15.6.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.6/yingji-0.15.6.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.6/yingji-0.15.6.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.15.6/yingji-0.15.6.apk"
     ]
 }
