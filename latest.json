@@ -1,19 +1,18 @@
 {
-    "versionCode": 43,
-    "versionName": "0.11.9",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.9/yingji-0.11.9.apk",
-    "sha256": "6d2007694710da5d64c087741f437ea16ca8d9b9e595f81be39ade0c88ce6b62",
-    "size": 41149659,
+    "versionCode": 44,
+    "versionName": "0.11.10",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk",
+    "sha256": "0386d049277b18c7bd882fca676dd25c6182b7e0ebe49a9b9184f2ecf6d4239d",
+    "size": 41149655,
     "notes": [
-        "修复应用内更新下载失败（Socket closed / 这条线路太慢 / HTTP 403）：下载线路从 3 条增加到 8 条（多家镜像 + jsDelivr + GitHub 官方），同时并发、谁先下完校验通过用谁",
-        "支持断点续传：某条线路中途断了不会从 0 重来，已下的部分保留、自动带着进度接着下，每个线路最多重试 3 次",
-        "慢线判定改为看「最近 10 秒」的速度（低于 20KB/s 才换线），网络一阵卡顿不会误杀正在下的线路",
-        "校验失败的文件自动删掉重下，下载完仍强制核对大小和 SHA-256 才安装"
+        "修复分享票根背景海报整张糊成一团：改为「顶部清晰、往下逐渐变糊、最后融进酒红底」的渐变模糊",
+        "顶部 0~380 像素使用清晰海报（720px 重采样）；从 380 开始渐隐，露出下面重度模糊的一层，到 760 完全过渡；长评短评都沿用同一套背景",
+        "其余同 0.11.9：应用内更新多镜像并发 + 断点续传 + 重试；详情页每场记录可「分享票根」"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.9/yingji-0.11.9.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.9/yingji-0.11.9.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.9/yingji-0.11.9.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.9/yingji-0.11.9.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk"
     ]
 }
