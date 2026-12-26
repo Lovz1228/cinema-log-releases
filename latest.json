@@ -1,18 +1,18 @@
 {
-    "versionCode": 72,
-    "versionName": "0.17.0",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.0/yingji-0.17.0.apk",
-    "sha256": "cb8362af2c88516b24b772685f306760cc6645609ebd29929faf872097ee5ffe",
-    "size": 41198811,
+    "versionCode": 74,
+    "versionName": "0.17.2",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk",
+    "sha256": "939e87c811e4c30df5f3841b47d3f97982f8fe05a576e4bbb1196e0ffcbc7913",
+    "size": 41215199,
     "notes": [
-        "新增「电影年鉴」：在小报页右上角点「电影年鉴 →」打开——自动把全部观影记录排成一本可以左右翻页的书：酒红烫金封面 → 每年的章节扉页（年份、场次、部数、小时、平均分）→ 这一年每一场观影的分享票根（按观影时间先后，票面自动记第几遍）→ 版权收尾页",
-        "票根与「分享票根 / 存相册」是同一套印章票版式（9:16 基准 + 长评自适应加高），统一风格、自动编号 ARCHIVE；只在翻到那一页时才生成，不额外占用存储；左右滑动翻页带书页翻转透视，底部显示页码与「第 N 张票根」",
-        "分享票根底部落款去掉了「银幕手账」：现在是「映迹 · 映像成迹」"
+        "电影年鉴翻开 / 合上动画：打开时书页绕左侧书脊由合拢（约 -78°）平滑摊开到平面，伴随放大、阴影收拢与淡入（720ms，先快后缓）；点「合上 ✕」或系统返回时反向翻走（340ms）再回到小报。左右翻页也加了绕书脊的轻微透视",
+        "修复底部「第 XXX 张票根」一直显示 001/002：原来误用了「同一部片第几遍」，现在按全书所有观影记录的先后统一编号（001、002、003…），并顺带标出「第 N 遍」",
+        "海报不再被文字遮挡：去掉详情页等海报上叠放的片名与年份（首页、片库、小报本来就无字）；海报无图时的居中淡色占位首字保留"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.0/yingji-0.17.0.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.0/yingji-0.17.0.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.0/yingji-0.17.0.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.0/yingji-0.17.0.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk"
     ]
 }
