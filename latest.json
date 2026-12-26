@@ -1,18 +1,18 @@
 {
-    "versionCode": 68,
-    "versionName": "0.16.1",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk",
-    "sha256": "fc8b0b8ef735fafd3b566628e48b3c6b26db6f9427a14b5a6d17ac457ac5f5dd",
-    "size": 41149659,
+    "versionCode": 69,
+    "versionName": "0.16.2",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.2/yingji-0.16.2.apk",
+    "sha256": "8bac3931aa588fb45135e49764785c84e092aafb6e4b0c3a09eef0e3dc07824e",
+    "size": 41149663,
     "notes": [
-        "整图比例改为 9:13（1080×1560），比上一版更紧凑一屏看完；沿用 0.16.0 票根 2.0 的全部设计：五区层级、两列观影信息网格、档案编号、酒红档案落款、克制纸感、小齿孔",
-        "为适配更紧凑画布：海报最大高度 1040→780，仍按原比例居中不裁切（占整图高度一半）；无海报时占位 520×780；片名分级字号 34 / 44 / 50",
-        "所有纵向间距整体收紧约 10~25%，边距、页脚与档案落款同步上提；影评自适应字号增设 22px 最小档；齿孔再微缩：上下半圆 20、四角 22、两侧 16"
+        "回退 9:13 的紧凑版式：字号、间距、齿孔恢复为 0.16.0 票根 2.0 的舒适比例（片名 40/50/58、齿孔 22/25/18、海报最大高度 1040、海报宽约 78%）",
+        "整图比例改为 9:21（1080×2520）修长竖版：一屏观感更像一张完整的纪念票纸，影评区域可用高度约 750px",
+        "长影评能保持大字号（34px）放下更多内容，不再一上来就缩小或截断；短影评下方保留较多纸面留白"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.2/yingji-0.16.2.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.2/yingji-0.16.2.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.2/yingji-0.16.2.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.2/yingji-0.16.2.apk"
     ]
 }
