@@ -1,22 +1,18 @@
 {
-    "versionCode": 67,
-    "versionName": "0.16.0",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.0/yingji-0.16.0.apk",
-    "sha256": "484b44ddccf959d178408ccc1b317f4eec7d3d4f131d1aadb35378fd28e79259",
+    "versionCode": 68,
+    "versionName": "0.16.1",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk",
+    "sha256": "fc8b0b8ef735fafd3b566628e48b3c6b26db6f9427a14b5a6d17ac457ac5f5dd",
     "size": 41149659,
     "notes": [
-        "电影身份重排层级：中文片名第一层（大号宋体）；原名 · 年份第二层（小一号、疏字距）；分隔线下方左边是「片长 MIN · 类型 · 第 N 遍」，右边是酒红五星 + 评分，评分与信息之间拉开了间距",
-        "观影信息改为两列网格：WHEN / 时间（日期大字 + 星期·时刻小字）、WITH / 同行、METHOD / 方式、PRICE / 票价（缺数据统一显示「—」）、PLACE / 地点（整行）；标签统一「ENGLISH / 中文」。流媒体场次按上一轮要求仍不显示票价栏和地点行",
-        "底部改为「档案落款」：原片名（外片）/ 中文名（国产片）以稍小字号 + 加宽字距的酒红衬线体呈现，不再是超大的金边艺术字；下方细线，页脚左边品牌、右边是新的档案编号",
-        "新增真正的档案编号：ARCHIVE NO. 年份-三位序号（如 ARCHIVE NO. 2026-001），按当年观影时间的先后顺序自动编号，同一条记录编号固定",
-        "齿孔缩小约 15~20% 更精致：上下半圆 27→22、四角 30→25、两侧 21→18",
-        "加入克制的纸张/胶片质感：全纸极淡的不规则噪点与短纤维、四边极轻泛黄、几团极淡的墨色不匀（都在文字之下，不抢内容）",
-        "海报宽度从约 65% 提升到 78%（竖版），保持居中、原比例不裁切；横版/超长海报先限高 1040 再等比缩宽；整张按 HERO → IDENTITY → SESSION → JOURNAL → ARCHIVE 五区组织"
+        "整图比例改为 9:13（1080×1560），比上一版更紧凑一屏看完；沿用 0.16.0 票根 2.0 的全部设计：五区层级、两列观影信息网格、档案编号、酒红档案落款、克制纸感、小齿孔",
+        "为适配更紧凑画布：海报最大高度 1040→780，仍按原比例居中不裁切（占整图高度一半）；无海报时占位 520×780；片名分级字号 34 / 44 / 50",
+        "所有纵向间距整体收紧约 10~25%，边距、页脚与档案落款同步上提；影评自适应字号增设 22px 最小档；齿孔再微缩：上下半圆 20、四角 22、两侧 16"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.0/yingji-0.16.0.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.0/yingji-0.16.0.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.0/yingji-0.16.0.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.0/yingji-0.16.0.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.16.1/yingji-0.16.1.apk"
     ]
 }
