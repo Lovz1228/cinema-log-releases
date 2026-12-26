@@ -1,18 +1,18 @@
 {
-    "versionCode": 44,
-    "versionName": "0.11.10",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk",
-    "sha256": "0386d049277b18c7bd882fca676dd25c6182b7e0ebe49a9b9184f2ecf6d4239d",
+    "versionCode": 45,
+    "versionName": "0.11.11",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk",
+    "sha256": "48e01cedf1aa75db0702c7ac42aa67d6927b727a51bc8731d550952f9b085a49",
     "size": 41149655,
     "notes": [
-        "修复分享票根背景海报整张糊成一团：改为「顶部清晰、往下逐渐变糊、最后融进酒红底」的渐变模糊",
-        "顶部 0~380 像素使用清晰海报（720px 重采样）；从 380 开始渐隐，露出下面重度模糊的一层，到 760 完全过渡；长评短评都沿用同一套背景",
-        "其余同 0.11.9：应用内更新多镜像并发 + 断点续传 + 重试；详情页每场记录可「分享票根」"
+        "观影记录每一场下面新增「存相册」按钮：一点就生成票根并存进手机相册 Pictures/映迹，不用再经过分享面板",
+        "「分享票根 ↗」保留：发微信、发朋友圈、发小红书、打印等仍走系统分享",
+        "存的同名规则：映迹票根_片名_日期-时间.png；票根版式与 0.11.10 相同（清晰海报在上、往下渐糊）"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.10/yingji-0.11.10.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.11.11/yingji-0.11.11.apk"
     ]
 }
