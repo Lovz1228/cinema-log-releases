@@ -1,18 +1,18 @@
 {
-    "versionCode": 74,
-    "versionName": "0.17.2",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk",
-    "sha256": "939e87c811e4c30df5f3841b47d3f97982f8fe05a576e4bbb1196e0ffcbc7913",
-    "size": 41215199,
+    "versionCode": 75,
+    "versionName": "0.17.3",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk",
+    "sha256": "a9965f9c33194d49b5406bb6ddf86f6bc5a918fbb82e299fd82f25847de19fa2",
+    "size": 41215195,
     "notes": [
-        "电影年鉴翻开 / 合上动画：打开时书页绕左侧书脊由合拢（约 -78°）平滑摊开到平面，伴随放大、阴影收拢与淡入（720ms，先快后缓）；点「合上 ✕」或系统返回时反向翻走（340ms）再回到小报。左右翻页也加了绕书脊的轻微透视",
-        "修复底部「第 XXX 张票根」一直显示 001/002：原来误用了「同一部片第几遍」，现在按全书所有观影记录的先后统一编号（001、002、003…），并顺带标出「第 N 遍」",
-        "海报不再被文字遮挡：去掉详情页等海报上叠放的片名与年份（首页、片库、小报本来就无字）；海报无图时的居中淡色占位首字保留"
+        "电影年鉴：二刷及以上的电影只生成一张票根，信息统一放在这一张——票面用最近一次观看的日期/方式/地点/票价/评分/影评，「第 N 遍」显示一共看了几遍；所有场次仍计入封面与年份扉页的场次、时长、花费统计",
+        "底部编号为全书统一连续编号（001、002、003…，按电影而不按场次）；二刷的片在编号后标「共 N 遍」",
+        "同步包含 0.17.2 的全部改动：年鉴翻开/合上的书本动画（720ms 开、340ms 合）、海报不再叠片名年份文字"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.2/yingji-0.17.2.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk"
     ]
 }
