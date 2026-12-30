@@ -1,18 +1,19 @@
 {
-    "versionCode": 76,
-    "versionName": "0.18.0",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk",
-    "sha256": "4707585539001f28ebba6a625fa8974d832559cf5ae515c9e7edc7fe30d1c7ef",
+    "versionCode": 77,
+    "versionName": "0.18.1",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk",
+    "sha256": "e7a37e26f063761d21880be1c6b6090e5f766f940d95089a8acad3121abbdd1b",
     "size": 41231579,
     "notes": [
-        "小报页新增「观影时间轴」：月度小报按「天」列出来（12.03、12.19…），年度小报按「月」列出（1月…12月）；每个节点写着当天/当月看过的片名，同一天看多场会标「共 N 场」",
-        "「存成长图」导出的长图也同步加上时间轴区块（位置在柱状图之后、最忙的一天之前），和页面用的是同一份数据",
-        "仅当月/当年有记录时显示；时间轴从最早一场排到最晚一场，和柱状图是同一段时间口径"
+        "小报瘦身：去掉「最忙的一天」和「打分最高」两块（页面与存成长图都去掉）",
+        "柱状图的每根柱子顶上标出场次数（月度=每周场次、年度=每月场次），没有记录的柱子标 0",
+        "年度「观影时间轴」改成蛇形环绕：4 列 × 3 行（1→2→3→4 拐到 8→7→6→5 再拐到 9→10→11→12），12 个月全都在，没有记录的月份保留为空（—），每个月列出当月看过的全部片名（自动换行，不再截断到 4 部）",
+        "月度「观影时间轴」保持按天竖排，但取消了“最多显示 4 部”的限制，并显示当天全部片名"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk"
     ]
 }
