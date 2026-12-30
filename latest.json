@@ -1,19 +1,17 @@
 {
-    "versionCode": 77,
-    "versionName": "0.18.1",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk",
-    "sha256": "e7a37e26f063761d21880be1c6b6090e5f766f940d95089a8acad3121abbdd1b",
-    "size": 41231579,
+    "versionCode": 78,
+    "versionName": "0.18.2",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk",
+    "sha256": "2f18b1ffc82e70afe4a5b3cd4824f5bceffd537f2eee22841f557a4c012276ed",
+    "size": 41231583,
     "notes": [
-        "小报瘦身：去掉「最忙的一天」和「打分最高」两块（页面与存成长图都去掉）",
-        "柱状图的每根柱子顶上标出场次数（月度=每周场次、年度=每月场次），没有记录的柱子标 0",
-        "年度「观影时间轴」改成蛇形环绕：4 列 × 3 行（1→2→3→4 拐到 8→7→6→5 再拐到 9→10→11→12），12 个月全都在，没有记录的月份保留为空（—），每个月列出当月看过的全部片名（自动换行，不再截断到 4 部）",
-        "月度「观影时间轴」保持按天竖排，但取消了“最多显示 4 部”的限制，并显示当天全部片名"
+        "观影时间轴去掉蛇形转折处的箭头（页面与长图都去掉）",
+        "时间轴每个月份格子加了清晰的主题色（酒红）细边框 + 极淡的酒红底，深浅两套主题都适配"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.1/yingji-0.18.1.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk"
     ]
 }
