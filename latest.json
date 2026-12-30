@@ -1,18 +1,18 @@
 {
-    "versionCode": 81,
-    "versionName": "0.20.0",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk",
-    "sha256": "15543112ea580fcd6e14c51f70893d77678f84596e3c5545ecd71119e6a3dee1",
+    "versionCode": 82,
+    "versionName": "0.20.1",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk",
+    "sha256": "7b89d26039ed6fd1e8ed726180b67ebebfb26e6a794a88b538aef8675e99ce30",
     "size": 41231579,
     "notes": [
-        "小报全面改成纸质档案风：和票根、年鉴同一套「奶油纸 + 酒红 + 墨色」，深色模式下小报也固定是纸质配色",
-        "长图重新装进一张深酒底上的奶油纸票：圆角纸面、上下各 7 个半圆打孔、墨色衬线数字、酒红柱状图与时间轴边框；落款右侧新增 ARCHIVE NO. 年份-001",
-        "页面同步：背景改奶油纸渐变、封面卡改奶油纸+酒红细边、按钮/分段/边框统一酒红；观影时间轴、按月柱状、统计六格、常看类型、最常去、总花费全部保留"
+        "回退 0.20.0 的「纸质档案风小报」：页面恢复玻璃卡片配色、长图恢复原来的配色，和 0.19.1 一致",
+        "去掉小报里关于场次、部数的口径说明小字（页面统计卡下方与长图里的「场 = 观影次数 · 部 = 去重后的电影 · 平均分按场次计算」）",
+        "其它内容不变：观影时间轴（1 月到 12 月顺序排列）、柱顶数字、二刷角标、ARCHIVE 落款都保留"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk"
     ]
 }
