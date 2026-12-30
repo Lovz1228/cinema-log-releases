@@ -1,17 +1,22 @@
 {
-    "versionCode": 78,
-    "versionName": "0.18.2",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk",
-    "sha256": "2f18b1ffc82e70afe4a5b3cd4824f5bceffd537f2eee22841f557a4c012276ed",
-    "size": 41231583,
+    "versionCode": 79,
+    "versionName": "0.19.0",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.0/yingji-0.19.0.apk",
+    "sha256": "5afbd360756818999383971cf4c89e0b110f2cfafbbfff612726bab4ce17c992",
+    "size": 41231579,
     "notes": [
-        "观影时间轴去掉蛇形转折处的箭头（页面与长图都去掉）",
-        "时间轴每个月份格子加了清晰的主题色（酒红）细边框 + 极淡的酒红底，深浅两套主题都适配"
+        "观影时间轴改为正常顺序：年度 12 个月按 1→12 排（页面 3 列 × 4 行，长图 4 列 × 3 行），不再蛇形环绕；月度仍按天竖排",
+        "时间轴片名放大（长图 23→26px、行距 30→34px，页面 12.5sp），场次数字更清晰；标题右侧改成「全年 12 个月 · 共 N 部」/「本月 N 天有记录 · 共 M 部」",
+        "没有记录的月份保留为空：页面与长图都是一格虚线框，中间写「本月暂无记录」",
+        "二刷角标：同一年里同一部片第二次及以后再看，时间轴上片名后带 ②③…（第 2 次看、第 3 次看）",
+        "同一个格里场次和片数不一样时写「N 场 · M 部」（比如某月看 9 场、其中 7 部不同的片），不再只写场次",
+        "统计卡加了一行口径小字：场 = 观影次数 · 部 = 去重后的电影 · 平均分按场次计算",
+        "长图柱顶的场次数字从 24px 放大到 30px，更容易看清"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.2/yingji-0.18.2.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.0/yingji-0.19.0.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.0/yingji-0.19.0.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.0/yingji-0.19.0.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.0/yingji-0.19.0.apk"
     ]
 }
