@@ -1,18 +1,18 @@
 {
-    "versionCode": 82,
-    "versionName": "0.20.1",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk",
-    "sha256": "7b89d26039ed6fd1e8ed726180b67ebebfb26e6a794a88b538aef8675e99ce30",
+    "versionCode": 83,
+    "versionName": "0.20.2",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.2/yingji-0.20.2.apk",
+    "sha256": "f67fc00d525a00250cf2ad40a976fa84e26ef6eabd2a35843b46216c46cb450c",
     "size": 41231579,
     "notes": [
-        "回退 0.20.0 的「纸质档案风小报」：页面恢复玻璃卡片配色、长图恢复原来的配色，和 0.19.1 一致",
-        "去掉小报里关于场次、部数的口径说明小字（页面统计卡下方与长图里的「场 = 观影次数 · 部 = 去重后的电影 · 平均分按场次计算」）",
-        "其它内容不变：观影时间轴（1 月到 12 月顺序排列）、柱顶数字、二刷角标、ARCHIVE 落款都保留"
+        "无记录的月份不再用虚线框：和普通月份一样的实线酒红边格子，只显示月份和短杠「—」，小报整体感不被打破",
+        "小报的观影时间轴副标统一改为「共 N 部」（月报/年报、页面与长图一致），不再出现「全年 12 个月」「本月 N 天有记录」这种说明",
+        "补齐 0.20.1 回退时漏带回来的 0.19.1 改动；其它与 0.20.1 一致（玻璃卡片配色、柱顶数字、二刷角标）"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.1/yingji-0.20.1.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.2/yingji-0.20.2.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.2/yingji-0.20.2.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.2/yingji-0.20.2.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.2/yingji-0.20.2.apk"
     ]
 }
