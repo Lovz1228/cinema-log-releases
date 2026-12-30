@@ -1,17 +1,18 @@
 {
-    "versionCode": 80,
-    "versionName": "0.19.1",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.1/yingji-0.19.1.apk",
-    "sha256": "6f3efa862897715da239d57ce41a76c4eb23b64d8717a9dc042b1509d1ed82e6",
+    "versionCode": 81,
+    "versionName": "0.20.0",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk",
+    "sha256": "15543112ea580fcd6e14c51f70893d77678f84596e3c5545ecd71119e6a3dee1",
     "size": 41231579,
     "notes": [
-        "回退「空月份虚线框」：没有记录的月份和普通月份一样是实线酒红边框的格子，只写月份、场次「—」和一条「—」",
-        "时间轴标题右侧去掉「全年 12 个月」「本月 N 天有记录」这类冗余说明，只保留「共 N 部」"
+        "小报全面改成纸质档案风：和票根、年鉴同一套「奶油纸 + 酒红 + 墨色」，深色模式下小报也固定是纸质配色",
+        "长图重新装进一张深酒底上的奶油纸票：圆角纸面、上下各 7 个半圆打孔、墨色衬线数字、酒红柱状图与时间轴边框；落款右侧新增 ARCHIVE NO. 年份-001",
+        "页面同步：背景改奶油纸渐变、封面卡改奶油纸+酒红细边、按钮/分段/边框统一酒红；观影时间轴、按月柱状、统计六格、常看类型、最常去、总花费全部保留"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.1/yingji-0.19.1.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.1/yingji-0.19.1.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.1/yingji-0.19.1.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.19.1/yingji-0.19.1.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.20.0/yingji-0.20.0.apk"
     ]
 }
