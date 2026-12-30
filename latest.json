@@ -1,19 +1,18 @@
 {
-    "versionCode": 86,
-    "versionName": "0.22.0",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.22.0/yingji-0.22.0.apk",
-    "sha256": "f28180e6dd9ce836bb30b4e5975353d32d22aa85df9828380f08b6f4caa9ca33",
-    "size": 41346267,
+    "versionCode": 87,
+    "versionName": "0.23.0",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.23.0/yingji-0.23.0.apk",
+    "sha256": "6d1465b9ffe9f108df3c280d9dbdb56c219071d9c967ceb6c0adad38295ca7ee",
+    "size": 41362655,
     "notes": [
-        "小报观影时间轴改版：年报和月报都改成竖排账本——每个月份（月报是每个日期）独立一段：左上酒红衬线月份 + 场次，下面每一部电影单独一行（前面一个小酒红圆点），段与段之间细线分隔；不再用 3 列窄格挤在一起，片名不会再折成两三行让人看岔行",
-        "没有记录的月份只显示月份和「—」，不占大格；「②③」等二刷角标保留",
-        "小报统计卡：三列数字之间加大留白、两行数据之间行距拉开；长数字（花费）自动缩字号并留足右边距，不再贴近「家影院」那一列（页面与导出长图都改了）",
-        "修复自动备份「立即备份一次」提示文件夹不可写：写入时先找到所选文件夹的文档再创建文件（之前直接用了文件夹树的地址），现在选好文件夹后可以正常自动备份、自动保留最近 3 份"
+        "新增「全年票根墙」：小报页切到「年度」后，右上角多加一个「票根墙 →」入口——把这一年的票根按观影时间先后排成一张长图（1080 宽，3 列），可单独存相册或分享",
+        "票根墙里每部片一张票根（和年鉴同一套规则：二刷三刷的片只出现一次，用最近一次那一场、标第 N 遍），按时间从早到晚、从左到右、从上到下排；顶部是金色大年份 +「年度票根墙」+ 共 N 张，底部落款 + ARCHIVE WALL 年份",
+        "另外两处上一版遗留：观影时间轴改成竖排账本（年报按月、月报按日，每部片一行）、小报统计三列数字留白加大不再挤在一起——都在这个包里"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.22.0/yingji-0.22.0.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.22.0/yingji-0.22.0.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.22.0/yingji-0.22.0.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.22.0/yingji-0.22.0.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.23.0/yingji-0.23.0.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.23.0/yingji-0.23.0.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.23.0/yingji-0.23.0.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.23.0/yingji-0.23.0.apk"
     ]
 }
