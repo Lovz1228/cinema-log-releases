@@ -1,18 +1,18 @@
 {
-    "versionCode": 75,
-    "versionName": "0.17.3",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk",
-    "sha256": "a9965f9c33194d49b5406bb6ddf86f6bc5a918fbb82e299fd82f25847de19fa2",
-    "size": 41215195,
+    "versionCode": 76,
+    "versionName": "0.18.0",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk",
+    "sha256": "4707585539001f28ebba6a625fa8974d832559cf5ae515c9e7edc7fe30d1c7ef",
+    "size": 41231579,
     "notes": [
-        "电影年鉴：二刷及以上的电影只生成一张票根，信息统一放在这一张——票面用最近一次观看的日期/方式/地点/票价/评分/影评，「第 N 遍」显示一共看了几遍；所有场次仍计入封面与年份扉页的场次、时长、花费统计",
-        "底部编号为全书统一连续编号（001、002、003…，按电影而不按场次）；二刷的片在编号后标「共 N 遍」",
-        "同步包含 0.17.2 的全部改动：年鉴翻开/合上的书本动画（720ms 开、340ms 合）、海报不再叠片名年份文字"
+        "小报页新增「观影时间轴」：月度小报按「天」列出来（12.03、12.19…），年度小报按「月」列出（1月…12月）；每个节点写着当天/当月看过的片名，同一天看多场会标「共 N 场」",
+        "「存成长图」导出的长图也同步加上时间轴区块（位置在柱状图之后、最忙的一天之前），和页面用的是同一份数据",
+        "仅当月/当年有记录时显示；时间轴从最早一场排到最晚一场，和柱状图是同一段时间口径"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.17.3/yingji-0.17.3.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.18.0/yingji-0.18.0.apk"
     ]
 }
