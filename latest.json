@@ -1,19 +1,18 @@
 {
-    "versionCode": 94,
-    "versionName": "0.27.0",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.0/yingji-0.27.0.apk",
-    "sha256": "6f2fec91d104bbef83b0e268d3eba8aa42e6868c31c05c54d807e2fb471d26ef",
-    "size": 41444575,
+    "versionCode": 95,
+    "versionName": "0.27.1",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk",
+    "sha256": "9b838f9cf89411945782039c11b2200f26993fc3a05c752f9da50dbccb25b21b",
+    "size": 41444571,
     "notes": [
-        "小报统计加深（月报、年报都生效，页面与分享长图同步更新）",
-        "评分分布：1–5 星各有几场，横向条形一眼看出你爱打几星（按场次评分，未打分的场次不计）",
-        "与上一周期对比：月报对上个月、年报对去年，场次 / 时长 / 花费多了还是少了（百分比，无上期数据显示「—」）",
-        "最长连续观影：连续每天至少看一场的最长天数，以及这段连续日期的起止区间"
+        "年报里没有上一年的数据可对比时，不再显示「较去年」这一栏（等明年有数据可比了会自动出现）",
+        "月报的「较上月」保持不变（没有上个月数据时仍显示「—」）",
+        "评分分布、最长连续观影不受影响"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.0/yingji-0.27.0.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.0/yingji-0.27.0.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.0/yingji-0.27.0.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.0/yingji-0.27.0.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk"
     ]
 }
