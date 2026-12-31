@@ -1,18 +1,19 @@
 {
-    "versionCode": 89,
-    "versionName": "0.24.1",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.24.1/yingji-0.24.1.apk",
-    "sha256": "625168460481c0dc6597cc0364cc21526aae4429dad9ff7428c97b09652f826c",
-    "size": 41379035,
+    "versionCode": 90,
+    "versionName": "0.25.0",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk",
+    "sha256": "f772f72c9ca623e4e32c232eef31fde07d141bf63662c49ec2ac184df21fa2c8",
+    "size": 41395419,
     "notes": [
-        "票根墙改回一屏版（不再翻页）：固定 1080×1920 一张图，整年票根按观影时间先后从左到右、从上到下全部排进去——手机上一屏放得下，一眼看完全年的观影足迹；和可以翻页的「年鉴」区分开",
-        "每张缩成一枚小票根：奶油色圆角卡 + 上下齿孔，上面是海报，下面是片名、日期（月.日）和本片评分（没打分则不显示）",
-        "格子数量随张数自动变化：60 部按 8 列排；月度只有几张时格子会自动变大，仍是一屏；点「存相册」「分享」保存的就是这一整张"
+        "资料深度第一批：抓取时自动带上导演、主演（前 5 位）、出品地区、原始语言——片名搜索「导演/演员」也能搜到",
+        "详情页新增：导演 / 主演 / 地区 / 语言 四行；自定义标签（显示为 #标签 胶囊）；还没看过的片子显示「想看理由」",
+        "编辑页新增两个可选输入：片单/标签（逗号或顿号分隔，如 宫崎骏补完计划、2026待看清单）与 想看理由/备注；选片后导演演员等自动填入",
+        "片库搜索框现在同时匹配 片名、原名、导演、演员、标签"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.24.1/yingji-0.24.1.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.24.1/yingji-0.24.1.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.24.1/yingji-0.24.1.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.24.1/yingji-0.24.1.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk"
     ]
 }
