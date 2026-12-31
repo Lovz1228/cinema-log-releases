@@ -1,17 +1,18 @@
 {
-    "versionCode": 91,
-    "versionName": "0.25.1",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk",
-    "sha256": "fd104f5a17495e74b1b4b31d56030f68e523329e8959e465882a3e0b4b4dc870",
-    "size": 41411803,
+    "versionCode": 92,
+    "versionName": "0.26.0",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk",
+    "sha256": "6a4313158a155356dcd5d72c12a3da89d97491f15827711077cd3623d35501ba",
+    "size": 41428187,
     "notes": [
-        "「抓取设置」页新增按钮：补全已录入影片资料——自动给还没有导演/主演/地区/语言的老记录去 TMDB 重新查资料并写入（按片名+年份匹配，优先同年），不改海报、剧照、评分和任何观影记录",
-        "补全时行上会显示进度「正在补全 x / N」，完成后提示补了几部；没搜到的可改片名后再点一次（也可以在编辑页重选影片，会一并补全）"
+        "片库筛选新增五个维度：导演、年份、类型、我的评分（3 / 4 / 4.5 星及以上）、片单标签——点一下即筛，可与搜索、状态、观影方式、影院、和谁叠加，横滑看全部，「清除」一键复原",
+        "修复「补全已录入影片资料」后详情页看不到新增信息：补全写进库里了，但页面还拿着旧缓存；现在从抓取设置返回时会重新读取数据",
+        "想看理由 / 备注（0.25.0 已加）会显示在想看影片的详情页"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk"
     ]
 }
