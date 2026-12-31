@@ -1,18 +1,18 @@
 {
-    "versionCode": 95,
-    "versionName": "0.27.1",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk",
-    "sha256": "9b838f9cf89411945782039c11b2200f26993fc3a05c752f9da50dbccb25b21b",
-    "size": 41444571,
+    "versionCode": 96,
+    "versionName": "0.27.2",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.2/yingji-0.27.2.apk",
+    "sha256": "3dfe50dfe30ab42743d5526d90a5b5bab23c677a09ec22e117dd515954309856",
+    "size": 41460959,
     "notes": [
-        "年报里没有上一年的数据可对比时，不再显示「较去年」这一栏（等明年有数据可比了会自动出现）",
-        "月报的「较上月」保持不变（没有上个月数据时仍显示「—」）",
-        "评分分布、最长连续观影不受影响"
+        "「补全已录入影片资料」升级：不再只补空缺，而是对库里所有影片重新抓取导演、主演、地区、语言，并把缺失的年份、片长、类型、简介一并补齐",
+        "所有旧观影记录对应的影片资料都会一起更新（海报、剧照、评分、短评、标签、想看理由等个人数据不动）",
+        "首页的「补全海报与资料」也会顺带写入导演、主演、地区、语言"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.1/yingji-0.27.1.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.2/yingji-0.27.2.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.2/yingji-0.27.2.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.2/yingji-0.27.2.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.2/yingji-0.27.2.apk"
     ]
 }
