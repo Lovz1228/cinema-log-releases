@@ -1,18 +1,17 @@
 {
-    "versionCode": 92,
-    "versionName": "0.26.0",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk",
-    "sha256": "6a4313158a155356dcd5d72c12a3da89d97491f15827711077cd3623d35501ba",
+    "versionCode": 93,
+    "versionName": "0.26.1",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.1/yingji-0.26.1.apk",
+    "sha256": "13abcd5fadfba730688cfea44dd65942095ba708457c121a37bc267ab3c3cb79",
     "size": 41428187,
     "notes": [
-        "片库筛选新增五个维度：导演、年份、类型、我的评分（3 / 4 / 4.5 星及以上）、片单标签——点一下即筛，可与搜索、状态、观影方式、影院、和谁叠加，横滑看全部，「清除」一键复原",
-        "修复「补全已录入影片资料」后详情页看不到新增信息：补全写进库里了，但页面还拿着旧缓存；现在从抓取设置返回时会重新读取数据",
-        "想看理由 / 备注（0.25.0 已加）会显示在想看影片的详情页"
+        "修复上一版（0.26.0）安装后仍显示 0.25.1：上次发版时安装包的版本号没有真的升上去，导致系统把新包当成同一个版本；这一版版本号已确认升到 0.26.1（versionCode 93），可正常覆盖安装",
+        "本版包含 0.26.0 的全部内容：片库新增导演/年份/类型/评分/标签五个筛选维度；从抓取设置返回后自动重新读取数据（补全资料后详情页立刻可见）"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.0/yingji-0.26.0.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.1/yingji-0.26.1.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.1/yingji-0.26.1.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.1/yingji-0.26.1.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.26.1/yingji-0.26.1.apk"
     ]
 }
