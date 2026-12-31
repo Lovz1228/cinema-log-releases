@@ -1,19 +1,17 @@
 {
-    "versionCode": 90,
-    "versionName": "0.25.0",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk",
-    "sha256": "f772f72c9ca623e4e32c232eef31fde07d141bf63662c49ec2ac184df21fa2c8",
-    "size": 41395419,
+    "versionCode": 91,
+    "versionName": "0.25.1",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk",
+    "sha256": "fd104f5a17495e74b1b4b31d56030f68e523329e8959e465882a3e0b4b4dc870",
+    "size": 41411803,
     "notes": [
-        "资料深度第一批：抓取时自动带上导演、主演（前 5 位）、出品地区、原始语言——片名搜索「导演/演员」也能搜到",
-        "详情页新增：导演 / 主演 / 地区 / 语言 四行；自定义标签（显示为 #标签 胶囊）；还没看过的片子显示「想看理由」",
-        "编辑页新增两个可选输入：片单/标签（逗号或顿号分隔，如 宫崎骏补完计划、2026待看清单）与 想看理由/备注；选片后导演演员等自动填入",
-        "片库搜索框现在同时匹配 片名、原名、导演、演员、标签"
+        "「抓取设置」页新增按钮：补全已录入影片资料——自动给还没有导演/主演/地区/语言的老记录去 TMDB 重新查资料并写入（按片名+年份匹配，优先同年），不改海报、剧照、评分和任何观影记录",
+        "补全时行上会显示进度「正在补全 x / N」，完成后提示补了几部；没搜到的可改片名后再点一次（也可以在编辑页重选影片，会一并补全）"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.0/yingji-0.25.0.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.25.1/yingji-0.25.1.apk"
     ]
 }
