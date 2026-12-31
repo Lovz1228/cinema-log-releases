@@ -1,18 +1,18 @@
 {
-    "versionCode": 98,
-    "versionName": "0.27.4",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.4/yingji-0.27.4.apk",
-    "sha256": "bea097fc606b57f5d42d83bea7ade79e2ef8470110579ced0af62cc6fb06d41d",
+    "versionCode": 99,
+    "versionName": "0.27.5",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk",
+    "sha256": "bba3e1a307a22238941eb7e7fe9033713dd296d7a3182aa4f4e86037ffcb0876",
     "size": 41460955,
     "notes": [
-        "详情页「地区 / 语言」不再左右两列并排，改为与导演、主演一致的「左标签 + 右侧内容」逐行排版",
-        "地区名称较长时（如 United States / United Arab Emirates）自动换行，不再和「语言」文字重叠",
-        "有地区无语言（或反之）时只显示有内容的那一行"
+        "备份修复：导出的备份现在包含导演、主演、地区、语言、标签、想看理由，换机或恢复备份后这些资料不会丢",
+        "回收站 30 天自动清理：App 启动时自动删掉超过 30 天的已删除影片和场次，并释放对应海报文件",
+        "评分口径统一：详情页顶部大评分与海报角标、片库「按评分筛选」都改为按场次打分取平均（没有场次评分时沿用原来的影片评分）"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.4/yingji-0.27.4.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.4/yingji-0.27.4.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.4/yingji-0.27.4.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.4/yingji-0.27.4.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk"
     ]
 }
