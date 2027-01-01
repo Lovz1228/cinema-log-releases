@@ -1,18 +1,20 @@
 {
-    "versionCode": 99,
-    "versionName": "0.27.5",
-    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk",
-    "sha256": "bba3e1a307a22238941eb7e7fe9033713dd296d7a3182aa4f4e86037ffcb0876",
-    "size": 41460955,
+    "versionCode": 100,
+    "versionName": "0.28.0",
+    "apkUrl": "https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.28.0/yingji-0.28.0.apk",
+    "sha256": "0c077e439c8fed0d91849587eaa730a363f5decc8ed58897a836547f351e1887",
+    "size": 2481443,
     "notes": [
-        "备份修复：导出的备份现在包含导演、主演、地区、语言、标签、想看理由，换机或恢复备份后这些资料不会丢",
-        "回收站 30 天自动清理：App 启动时自动删掉超过 30 天的已删除影片和场次，并释放对应海报文件",
-        "评分口径统一：详情页顶部大评分与海报角标、片库「按评分筛选」都改为按场次打分取平均（没有场次评分时沿用原来的影片评分）"
+        "地区中文化：新抓取或补全的影片，地区直接存成中文（美国、日本、中国香港等）；旧记录打开详情页也会自动显示成中文",
+        "搜索更好用：片库和首页搜索现在除了片名、导演、主演、标签，还能搜短评、同伴和影院",
+        "批量补全可取消：首页和抓取设置里的批量补全，进行中再点一下就能取消，结束后会列出没搜到的片名",
+        "安装包大幅减小：开启代码压缩与资源优化，安装包从约 41.5 MB 降到约 2.5 MB，功能和数据不受影响",
+        "月报、年报和票根墙可以回看历史：顶部加了左右切换年月的箭头，可以从第一条观影记录一路翻到现在；2027 年也能回看 2026 年的年报、月报和票根墙，越界会自动停在最早或当前年月"
     ],
     "apkMirrors": [
-        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk",
-        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk",
-        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk",
-        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.27.5/yingji-0.27.5.apk"
+        "https://hk.gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.28.0/yingji-0.28.0.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.28.0/yingji-0.28.0.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.28.0/yingji-0.28.0.apk",
+        "https://ghproxy.imciel.com/https://github.com/Lovz1228/cinema-log-releases/releases/download/v0.28.0/yingji-0.28.0.apk"
     ]
 }
